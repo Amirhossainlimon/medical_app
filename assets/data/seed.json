@@ -1,0 +1,22 @@
+{
+  "users": [
+    { "id": "u1", "name": "Amir Hossain", "email": "amir@example.com", "role": "patient" },
+    { "id": "u2", "name": "Dr. Limon", "email": "dr.limon@example.com", "role": "doctor" }
+  ],
+  "appointments": [
+    { "id": "a1", "patientId": "u1", "doctorId": "u2", "datetime": "2026-01-10T09:30:00Z", "status": "confirmed", "reason": "Follow-up" },
+    { "id": "a2", "patientId": "u1", "doctorId": "u2", "datetime": "2026-01-17T14:00:00Z", "status": "pending", "reason": "Consultation" }
+  ],
+  "records": [
+    { "id": "r1", "patientId": "u1", "title": "Blood Test", "date": "2025-12-20", "summary": "Normal ranges" },
+    { "id": "r2", "patientId": "u1", "title": "ECG", "date": "2025-11-15", "summary": "Sinus rhythm" }
+  ],
+  "forum": [
+    { "id": "f1", "authorId": "u1", "title": "How to prepare for blood test?", "content": "Fasting questions...", "tags": ["lab", "prep"] },
+    { "id": "f2", "authorId": "u2", "title": "After surgery care", "content": "Key steps...", "tags": ["surgery", "care"] }
+  ],
+  "messages": [
+    { "id": "m1", "fromId": "u1", "toId": "u2", "text": "Hello Doctor!", "ts": 1735000000 },
+    { "id": "m2", "fromId": "u2", "toId": "u1", "text": "Hi Amir, how can I help?", "ts": 1735000500 }
+  ]
+}
